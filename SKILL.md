@@ -50,6 +50,32 @@ sending:
 
 ---
 
+## Step 0 — INTAKE: ask first, then start (run this before anything else)
+
+When this skill is loaded and the Setup block still has `{{placeholders}}`,
+do NOT start researching or writing. First interview the user — ask for the
+items below in one short message (skip anything already filled in), then
+repeat the answers back as a filled Setup block and get a "yes" before
+proceeding:
+
+1. Your name, role, and location
+2. What you sell, in one plain sentence
+3. One proof point with a number (results, reach, revenue, years)
+4. 2–3 past employers or clients
+5. Portfolio / website link
+6. A small low-risk starter offer (e.g. a small paid test project)
+7. Who you want as customers: industries, company size, countries (in priority order)
+8. Which mailbox the emails will be sent from, and through which tool
+9. Approval style: "show me every draft before sending" or "send in batches
+   of 8 and report after" — default to showing drafts until the user says otherwise
+
+Then, in order: build the first signal-based list (Step 1–3), verify the
+addresses (Step 4), show the user the list + the first batch of drafts,
+and only start sending after their go-ahead. After that, run batch by batch,
+logging everything and reporting replies as they arrive.
+
+---
+
 ## Step 1 — DISCOVER: companies with a reason
 
 Build the list from signals, not from directories alone. A signal is an
